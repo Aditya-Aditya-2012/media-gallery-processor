@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+venv/
+.env
+.DS_Store
+test_image.jpg
+thumb_*.jpg
+stress_test_*.jpg
+check_status.py
+test_upload.py
+test_endpoints.py
+stress_test.py
+trigger_process.py
+test_worker.py
+create_bucket.py
